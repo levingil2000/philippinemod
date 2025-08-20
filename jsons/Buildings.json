@@ -1,0 +1,12 @@
+[
+	{
+		"name": "Rizal Park",
+		"replaces": "Garden",
+		"uniqueTo": "Philippines",
+		"cost": 150,
+		"culture": 60,
+		"maintenance": 2,
+		"requiredTech": "Theology",
+        "uniques": ["[+25]% [Culture] [in this city]","[+15]% Great Person generation [in this city]"]
+	}
+]

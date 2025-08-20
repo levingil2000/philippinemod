@@ -1,0 +1,15 @@
+[
+	{
+		"name": "Katipuneros",
+		"unitType": "Gunpowder",
+		"uniqueTo": "Philippines",
+		"replaces": "Rifleman",
+		"movement": 2,
+		"strength": 34,
+		"cost": 180,
+		"requiredTech": "Gunpowder",
+		"upgradesTo": "Great War Infantry",
+		"promotions": ["Ignore terrain cost","Cover I"],
+		"attackSound": "shot"
+	}
+]
